@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Seu primeiro agente de IA: guia prático em 6 plataformas</title>
+<meta name="description" content="Passo a passo para criar o primeiro agente de IA em 6 plataformas, com prompts prontos para copiar e os cuidados de permissão. PDF grátis, 26 páginas, sem cadastro." />
+<meta name="author" content="Vinícius M. Fornari" />
+<meta name="robots" content="index,follow" />
+<link rel="canonical" href="https://viniciusmfornari.com.br/guia-agentes/" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:site_name" content="Vinícius M. Fornari" />
+<meta property="og:url" content="https://viniciusmfornari.com.br/guia-agentes/" />
+<meta property="og:title" content="Seu primeiro agente de IA: guia prático em 6 plataformas" />
+<meta property="og:description" content="Passo a passo para criar o primeiro agente de IA em 6 plataformas, com prompts prontos para copiar e os cuidados de permissão. PDF grátis, 26 páginas." />
+<meta property="og:image" content="https://viniciusmfornari.com.br/guia-agentes/og-capa.jpg" />
+<meta property="og:image:alt" content="Capa do guia Seu primeiro agente de IA: guia prático em 6 plataformas" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="1699" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Seu primeiro agente de IA: guia prático em 6 plataformas" />
+<meta name="twitter:description" content="Passo a passo para criar o primeiro agente de IA em 6 plataformas, com prompts prontos para copiar e os cuidados de permissão. PDF grátis, 26 páginas." />
+<meta name="twitter:image" content="https://viniciusmfornari.com.br/guia-agentes/og-capa.jpg" />
+<meta name="twitter:image:alt" content="Capa do guia Seu primeiro agente de IA: guia prático em 6 plataformas" />
+<meta name="theme-color" content="#0a0a0a" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Manrope:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../styles.css?v=48228f83" />
+<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png" />
+<link rel="icon" type="image/png" sizes="192x192" href="../favicon-192.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
+<link rel="preload" as="image" href="capa.webp" type="image/webp" fetchpriority="high" />
+<style>
+  .guia-dl {
+    font-weight: 700;
+    font-size: 15px;
+    min-height: 48px;
+    justify-content: center;
+  }
+  .lp-hero__copy .lp-hero__meta {
+    max-width: 40ch;
+  }
+  .lp-signoff {
+    margin: 0;
+    padding: 8px var(--pad-x) 40px;
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--fg-dim);
+  }
+  .lp-signoff a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-decoration-color: var(--accent);
+    text-underline-offset: 0.18em;
+  }
+  .lp-signoff a:hover { color: var(--accent); }
+  @media (max-width: 420px) {
+    .guia-dl { white-space: normal; text-align: center; }
+  }
+</style>
+</head>
+<body class="lp-page" data-theme="dark" data-accent="lime">
+
+<header class="nav">
+  <a href="../index.html" class="nav__logo" aria-label="Vinícius M. Fornari">
+    <span class="nav__wordmark-img" role="img" aria-label="Vinícius M. Fornari"></span>
+  </a>
+  <nav class="nav__links" aria-label="Principal">
+    <a href="../index.html#inicio">Início</a>
+    <a href="../index.html#biografia">Biografia</a>
+    <a href="../index.html#expertise">Expertise</a>
+    <a href="../index.html#materiais">Materiais</a>
+    <a href="../blog/index.html">Blog</a>
+  </nav>
+  <a href="../index.html#materiais" class="nav__cta">
+    <span>Materiais</span>
+    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7h8M7.5 3.5L11 7l-3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+  <button type="button" class="nav__burger" id="nav-burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-drawer">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<div class="nav-drawer" id="nav-drawer" hidden>
+  <div class="nav-drawer__backdrop" data-drawer-close></div>
+  <nav class="nav-drawer__panel" aria-label="Navegação mobile">
+    <div class="nav-drawer__head">
+      <span class="nav-drawer__eyebrow">Menu</span>
+      <button type="button" class="nav-drawer__close" data-drawer-close aria-label="Fechar menu">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <ul class="nav-drawer__links">
+      <li><a href="../index.html#inicio" data-drawer-close><span class="num">01</span><span class="lbl">Início</span></a></li>
+      <li><a href="../index.html#biografia" data-drawer-close><span class="num">02</span><span class="lbl">Biografia</span></a></li>
+      <li><a href="../index.html#expertise" data-drawer-close><span class="num">03</span><span class="lbl">Expertise</span></a></li>
+      <li><a href="../index.html#materiais" data-drawer-close><span class="num">04</span><span class="lbl">Materiais</span></a></li>
+      <li><a href="../blog/index.html" data-drawer-close><span class="num">05</span><span class="lbl">Blog</span></a></li>
+    </ul>
+    <div class="nav-drawer__foot">
+      <a href="https://www.linkedin.com/in/viniciusfornari/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.instagram.com/viniciusmfornari/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </nav>
+</div>
+
+<main>
+  <section class="lp-hero" id="topo">
+    <div class="lp-hero__grid">
+      <div class="lp-hero__copy">
+        <p class="lp-hero__kicker">GUIA GRATUITO</p>
+        <h1 class="lp-hero__title lp-hero__title--long">
+          <span class="lp-hero__line lp-hero__line--light">Seu primeiro agente</span>
+          <span class="lp-hero__line">de IA</span>
+        </h1>
+        <p class="lp-hero__sub">Guia prático em 6 plataformas</p>
+        <p>Passo a passo para criar o primeiro agente no Muse, da Meta, nos dots, da OpenAI, no Claude Duet, da Anthropic, nas Tarefas do Gemini, do Google, no Grok Bot e no OpenClaw. Vêm prompts prontos para copiar e os cuidados de permissão antes de deixar o agente agir.</p>
+        <div class="lp-hero__actions">
+          <a class="btn btn--solid guia-dl" href="seu-primeiro-agente-de-ia.pdf" download="seu-primeiro-agente-de-ia.pdf">
+            <span>Baixar o guia grátis</span>
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M7 2v6.2M4.4 6.1L7 8.7l2.6-2.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 11.5h9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </a>
+          <p class="lp-hero__meta">PDF · 26 páginas · sem cadastro</p>
+          <a class="lp-hero__down" href="#plataformas" aria-label="Ver as seis plataformas">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 7l5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+      <figure class="lp-hero__figure">
+        <img class="lp-hero__cover" src="capa.webp" width="909" height="1287" alt="Capa do guia Seu primeiro agente de IA: guia prático em 6 plataformas" fetchpriority="high" decoding="async" />
+      </figure>
+    </div>
+  </section>
+
+  <section class="lp-section lp-section--ink" id="plataformas">
+    <div class="lp-section__inner">
+      <h2 class="lp-section__title">As seis plataformas</h2>
+      <p class="lp-section__intro">O PDF repete o mesmo formato em cada uma: para quem serve, como entrar, o passo a passo da primeira tarefa e um prompt para colar.</p>
+      <ol class="lp-entries">
+        <li>
+          <h3><span class="lp-entries__num">01</span>Muse, da Meta</h3>
+          <p>Compras, viagem, pedidos, lembretes e pesquisa, sem parte técnica. Dá para conversar com ele pelo WhatsApp.</p>
+        </li>
+        <li>
+          <h3><span class="lp-entries__num">02</span>dots, da OpenAI</h3>
+          <p>Leva um trabalho de uma conversa para a outra: uma apresentação, o conteúdo de uma palestra, ou um assunto que ele acompanha e avisa quando muda.</p>
+        </li>
+        <li>
+          <h3><span class="lp-entries__num">03</span>Claude Duet, da Anthropic</h3>
+          <p>E-mail e agenda. De manhã ele separa o que precisa de você e já começa os rascunhos.</p>
+        </li>
+        <li>
+          <h3><span class="lp-entries__num">04</span>Tarefas do Gemini, do Google</h3>
+          <p>Para quem já trabalha no Gmail, na Agenda, no Drive, no Docs e no Sheets.</p>
+        </li>
+        <li>
+          <h3><span class="lp-entries__num">05</span>Grok Bot</h3>
+          <p>Vários assistentes, cada um com uma função, um bot que coordena os outros, rotina por horário e apps conectados.</p>
+        </li>
+        <li>
+          <h3><span class="lp-entries__num">06</span>OpenClaw</h3>
+          <p>Roda no seu computador. Você escolhe o modelo e conversa pelo WhatsApp, Telegram, Discord ou Slack.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="lp-section" id="permissao">
+    <div class="lp-section__inner">
+      <h2 class="lp-section__title">Permissão antes de soltar</h2>
+      <p class="lp-section__intro">Agente não é chatbot. Ele entra no que você autorizar e pode continuar com o app fechado. Em cada plataforma, o guia marca o que ligar e o que deixar pedindo o seu ok antes de enviar, pagar ou apagar.</p>
+      <ul class="lp-list">
+        <li>O caminho até a primeira tarefa, clique a clique.</li>
+        <li>Prompt pronto para copiar e adaptar ao seu caso.</li>
+        <li>Onde fica a permissão, e o que não liberar de primeira.</li>
+      </ul>
+      <p class="lp-section__note">Se um botão estiver com outro nome no app, o guia diz o que procurar no lugar dele.</p>
+    </div>
+  </section>
+
+  <section class="lp-offer" id="baixar" aria-label="Download do guia">
+    <div class="lp-offer__inner">
+      <a class="btn btn--solid guia-dl" href="seu-primeiro-agente-de-ia.pdf" download="seu-primeiro-agente-de-ia.pdf">
+        <span>Baixar o guia grátis</span>
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M7 2v6.2M4.4 6.1L7 8.7l2.6-2.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 11.5h9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </a>
+      <p class="lp-offer__meta">PDF · 26 PÁGINAS · SEM CADASTRO</p>
+    </div>
+  </section>
+
+  <p class="lp-signoff"><a href="https://www.instagram.com/viniciusmfornari/" target="_blank" rel="noopener">@viniciusmfornari</a> · <a href="../index.html">Início</a> · <a href="../links/">Links</a></p>
+</main>
+
+<footer class="ft">
+  <div class="ft__top">
+    <a href="../index.html#inicio" class="ft__logo" aria-label="Topo">
+      <span class="ft__mark">
+        <svg class="ft__mark-svg" viewBox="229 274 667 577" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M 772.042969 488.125 L 895.621094 274.027344 L 686.074219 274.027344 L 562.496094 488.125 L 438.921875 274.027344 L 229.375 274.027344 L 457.722656 669.46875 L 562.496094 850.964844 L 667.269531 669.46875 L 562.496094 488.125 Z"/></svg>
+      </span>
+    </a>
+    <h3 class="ft__handle">@viniciusmfornari</h3>
+    <span class="ft__divider" aria-hidden="true"></span>
+    <div class="ft__socials">
+      <a href="https://www.linkedin.com/in/viniciusfornari/" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67h-3.55V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 11-.01-4.12 2.06 2.06 0 01.01 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/viniciusmfornari/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="ft__bottom">
+    <span class="ft__cr">© Copyright VMF · Todos os direitos reservados</span>
+    <span class="ft__nav">
+      <a href="../index.html#inicio">Início</a>
+      <a href="../index.html#biografia">Biografia</a>
+      <a href="../index.html#expertise">Expertise</a>
+      <a href="../index.html#materiais">Materiais</a>
+    </span>
+  </div>
+</footer>
+
+<div class="cookies" id="cookies" hidden>
+  <div class="cookies__inner">
+    <div class="cookies__text">
+      <strong>Sobre cookies neste site</strong>
+      <p>Ao utilizar nosso site você aceita que usamos cookies e tecnologias semelhantes para realizar análises de acesso e estatísticas.</p>
+    </div>
+    <div class="cookies__btns">
+      <button type="button" class="btn btn--ghost btn--sm" id="cookies-deny">Negar</button>
+      <button type="button" class="btn btn--solid btn--sm" id="cookies-accept">Aceitar</button>
+    </div>
+  </div>
+</div>
+
+<script src="../enhancements.js?v=23b8a07c"></script>
+</body>
+</html>

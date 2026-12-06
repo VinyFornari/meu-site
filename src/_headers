@@ -22,6 +22,17 @@
 /como-vender/
   Cache-Control: public, max-age=0, must-revalidate
 
+/guia-agentes
+  Cache-Control: public, max-age=0, must-revalidate
+
+/guia-agentes/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/guia-agentes/seu-primeiro-agente-de-ia.pdf
+  Content-Type: application/pdf
+  Content-Disposition: inline; filename="seu-primeiro-agente-de-ia.pdf"
+  Cache-Control: public, max-age=3600
+
 /livro
   Cache-Control: public, max-age=0, must-revalidate
 
